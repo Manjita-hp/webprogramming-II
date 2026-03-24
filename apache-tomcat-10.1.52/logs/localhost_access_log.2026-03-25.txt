@@ -1,0 +1,16 @@
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:00:05 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 11909
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:00:05 +0545] "GET /SpringMvcHelloWorld/style.css HTTP/1.1" 404 760
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:00:05 +0545] "GET /SpringMvcHelloWorld/page7.png HTTP/1.1" 404 760
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:00:05 +0545] "GET /SpringMvcHelloWorld/image6.png HTTP/1.1" 404 761
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:00:05 +0545] "GET /SpringMvcHelloWorld/image1.png HTTP/1.1" 404 761
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:00:05 +0545] "GET /SpringMvcHelloWorld/founderimage.png HTTP/1.1" 404 767
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:42 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 836
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:42 +0545] "GET /SpringMvcHelloWorld/style.css HTTP/1.1" 404 760
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:51 +0545] "GET /SpringMvcHelloWorld/home HTTP/1.1" 200 12292
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:51 +0545] "GET /SpringMvcHelloWorld/style.css HTTP/1.1" 404 760
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:51 +0545] "GET /SpringMvcHelloWorld/image6.png HTTP/1.1" 404 761
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:51 +0545] "GET /SpringMvcHelloWorld/page7.png HTTP/1.1" 404 760
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:51 +0545] "GET /SpringMvcHelloWorld/founderimage.png HTTP/1.1" 404 767
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:05:51 +0545] "GET /SpringMvcHelloWorld/image1.png HTTP/1.1" 404 761
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:06:01 +0545] "GET /SpringMvcHelloWorld/login HTTP/1.1" 200 4885
+0:0:0:0:0:0:0:1 - - [25/Mar/2026:00:06:06 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 6874

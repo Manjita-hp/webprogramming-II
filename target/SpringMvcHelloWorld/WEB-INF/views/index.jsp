@@ -9,22 +9,8 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
-
-<body>
-    <div class="card">
-        <h1>Spring MVC Hello World</h1>
-
-        <!-- Display the greeting from the Model -->
-        <p class="greeting">${greeting}</p>
-
-        <p class="info">
-            Try: <a href="${pageContext.request.contextPath}/hello?name=Abiral">/hello?name=Abiral</a>
-        </p>
-    </div>
-</body>
-</html>
-
 
 <body>
 
@@ -49,7 +35,7 @@
                     </li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     <li class="nav-item"><a class="btn btn-premium btn-signup-nav ms-lg-3 px-4"
-                            href="register.html">Sign Up</a></li>
+                            href="${pageContext.request.contextPath}/register"><i class="bi bi-person-circle me-1"></i> Register</a></li>
                 </ul>
             </div>
         </div>
@@ -97,7 +83,8 @@
                         <div class="card-body text-center p-4">
                             <span class="badge bg-light text-dark mb-2">Tools</span>
                             <h5 class="fw-bold">Artisan Brush Set</h5>
-                            <p class="price-tag mb-3" style="color: var(--pastel-dark-pink); font-weight: 700;">NPR 2,200</p>
+                            <p class="price-tag mb-3" style="color: var(--pastel-dark-pink); font-weight: 700;">NPR
+                                2,200</p>
                             <a href="page1.html" class="btn btn-pastel w-100">Shop Tools</a>
                         </div>
                     </div>
@@ -109,7 +96,8 @@
                         <div class="card-body text-center p-4">
                             <span class="badge bg-light text-dark mb-2">Lips</span>
                             <h5 class="fw-bold">Velvet Rose Lipstick</h5>
-                            <p class="price-tag mb-3" style="color: var(--pastel-dark-pink); font-weight: 700;">NPR 750</p>
+                            <p class="price-tag mb-3" style="color: var(--pastel-dark-pink); font-weight: 700;">NPR 750
+                            </p>
                             <a href="page3.html" class="btn btn-pastel w-100">Shop Lips</a>
                         </div>
                     </div>
@@ -121,7 +109,8 @@
                         <div class="card-body text-center p-4">
                             <span class="badge bg-light text-dark mb-2">Face</span>
                             <h5 class="fw-bold">Radiant Silk Blush</h5>
-                            <p class="price-tag mb-3" style="color: var(--pastel-dark-pink); font-weight: 700;">NPR 1,250</p>
+                            <p class="price-tag mb-3" style="color: var(--pastel-dark-pink); font-weight: 700;">NPR
+                                1,250</p>
                             <a href="page2.html" class="btn btn-pastel w-100">Shop Face</a>
                         </div>
                     </div>
