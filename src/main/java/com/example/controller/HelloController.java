@@ -39,22 +39,38 @@ import org.springframework.web.bind.annotation.RequestParam;
 @Controller
 public class HelloController {
 
+    /**
+     * Handles GET requests to the root URL "/".
+     * Redirects the user to the /hello page.
+     */
     @GetMapping("/")
     public String home() {
         return "redirect:/hello";
     }
 
+    /**
+     * Handles GET requests to "/hello".
+     *
+     * @param name  optional query parameter (e.g., /hello?name=Abiral)
+     * @param model the Model object to pass data to the View
+     * @return the view name "hello" (resolved to /WEB-INF/views/hello.jsp)
+     */
     @GetMapping("/hello")
     public String hello(
             @RequestParam(value = "name", defaultValue = "World") String name,
             Model model) {
 
+        // Add the greeting directly as a String attribute to the Model
         model.addAttribute("greeting", "Hello, " + name + "!");
+
+        // Return the view name - ViewResolver will resolve this to /WEB-INF/views/hello.jsp
         return "hello";
-    }
+            }
 
     @GetMapping("/home")
-public String index() {
-    return "index";
-}
+    public String index(){
+        // Return the view name - ViewResolver will resolve this to /WEB-INF/views/hello.jsp
+        return "index";
+
+    }
 }

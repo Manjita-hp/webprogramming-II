@@ -1,0 +1,132 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.example:SpringMvcHelloWorld >-------------------
+[INFO] Building Spring MVC Hello World 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ SpringMvcHelloWorld ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] skip non existing resourceDirectory C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ SpringMvcHelloWorld ---
+[INFO] Changes detected - recompiling the module!
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 15 source files to C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[12,25] cannot access com.example.model.User
+  bad source file: C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\src\main\java\com\example\model\User.java
+    file does not contain class com.example.model.User
+    Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[37,12] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[53,17] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[64,12] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[74,12] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[84,37] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[84,12] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[106,13] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[27,56] cannot find symbol
+  symbol:   class User
+  location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[39,53] cannot find symbol
+  symbol:   class User
+  location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[56,14] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[107,9] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[107,22] cannot find symbol
+  symbol:   class User
+  location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[22,40] cannot find symbol
+  symbol:   class User
+  location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[40,9] cannot find symbol
+  symbol:   class User
+  location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/LoginController.java:[31,9] cannot find symbol
+  symbol:   class User
+  location: class com.example.controller.LoginController
+[INFO] 16 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.535 s
+[INFO] Finished at: 2026-04-06T11:31:21+05:45
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project SpringMvcHelloWorld: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[12,25] cannot access com.example.model.User
+[ERROR]   bad source file: C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\src\main\java\com\example\model\User.java
+[ERROR]     file does not contain class com.example.model.User
+[ERROR]     Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[37,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[53,17] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[64,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[74,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[84,37] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[84,12] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[106,13] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[27,56] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[39,53] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[56,14] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[107,9] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/service/UserService.java:[107,22] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.service.UserService
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[22,40] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/UserController.java:[40,9] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.controller.UserController
+[ERROR] /C:/Users/ACER/OneDrive/Documents/SpringMvcHelloWorld 1/src/main/java/com/example/controller/LoginController.java:[31,9] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: class com.example.controller.LoginController
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

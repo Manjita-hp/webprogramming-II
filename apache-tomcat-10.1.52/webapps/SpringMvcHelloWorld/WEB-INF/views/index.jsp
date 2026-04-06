@@ -10,6 +10,519 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700;900&display=swap');
+
+        :root {
+          /* Lavender & Soft Pink Dream Palette */
+          --pastel-pink: #fff0f5;
+          /* Lavender Blush */
+          --pastel-lavender: #f3e5f5;
+          /* Soft Lavender */
+          --pastel-dark-pink: #d81b60;
+          /* Deep Pinkish Lavender */
+          --gold-accent: #b39ddb;
+          /* Muted Purple Gold */
+          --gold-light: #fdfbff;
+          --text-dark: #311b92;
+          /* Deep Indigo shadow */
+          --text-muted: #7e57c2;
+          --bg-creme: #fcfaff;
+          --bg-gradient: linear-gradient(135deg, #f3e5f5 0%, #fff0f5 100%);
+          --accent-gradient: linear-gradient(135deg, #d81b60 0%, #b39ddb 100%);
+          --premium-shadow: 0 10px 40px rgba(126, 87, 194, 0.1);
+        
+          --glass-bg: rgba(255, 255, 255, 0.94);
+          --glass-border: rgba(216, 27, 96, 0.1);
+        
+          --font-header: 'Playfair Display', serif;
+          --font-body: 'Outfit', sans-serif;
+          --transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        /* --- Reveal Animation --- */
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+        
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        
+        .reveal {
+          animation: fadeInUp 1s ease-out forwards;
+        }
+        
+        body {
+          font-family: var(--font-body);
+          background-color: var(--bg-creme);
+          color: var(--text-dark);
+          overflow-x: hidden;
+          line-height: 1.7;
+        }
+        
+        h1,
+        h2,
+        h3,
+        h4,
+        .premium-header {
+          font-family: var(--font-header);
+          font-weight: 700;
+          letter-spacing: -0.02em;
+        }
+        
+        /* Colorful Vibrant Background for Auth */
+        .auth-centered-container {
+          min-height: 100vh;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 2rem;
+          background: linear-gradient(135deg, #fff0f0 0%, #fdf5e6 50%, #fff0f0 100%);
+          position: relative;
+          overflow: hidden;
+        }
+        
+        .auth-centered-container::before {
+          content: '';
+          position: absolute;
+          width: 150%;
+          height: 150%;
+          background: radial-gradient(circle, rgba(255, 143, 163, 0.15) 0%, transparent 70%);
+          top: -25%;
+          left: -25%;
+          animation: rotate 25s linear infinite;
+        }
+        
+        @keyframes rotate {
+          from {
+            transform: rotate(0deg);
+          }
+        
+          to {
+            transform: rotate(360deg);
+          }
+        }
+        
+        .auth-floating-card {
+          background: white;
+          border-radius: 30px;
+          box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+          width: 100%;
+          max-width: 500px;
+          overflow: hidden;
+          border: 1px solid rgba(197, 160, 89, 0.1);
+          animation: floatUp 0.8s ease-out;
+        }
+        
+        @keyframes floatUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+        
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        
+        .btn-premium {
+          background: var(--accent-gradient);
+          border: none;
+          color: white !important;
+          padding: 14px 40px;
+          border-radius: 50px;
+          font-weight: 700;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+          font-size: 0.8rem;
+          transition: var(--transition);
+          box-shadow: 0 6px 20px rgba(224, 122, 122, 0.2);
+          position: relative;
+          overflow: hidden;
+          z-index: 1;
+        }
+        
+        .btn-premium::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: -100%;
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+          transition: 0.5s;
+          z-index: -1;
+        }
+        
+        .btn-premium:hover::before {
+          left: 100%;
+        }
+        
+        .btn-premium:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 12px 30px rgba(224, 122, 122, 0.3);
+        }
+        
+        .form-floating>.form-control:focus {
+          border-color: var(--pastel-dark-pink);
+          box-shadow: 0 0 0 0.25rem rgba(224, 122, 122, 0.1);
+        }
+        
+        .navbar {
+          backdrop-filter: blur(15px) saturate(180%);
+          -webkit-backdrop-filter: blur(15px) saturate(180%);
+          background-color: rgba(255, 255, 255, 0.8) !important;
+          border-bottom: 1px solid var(--glass-border);
+          padding: 1.2rem 0;
+          transition: var(--transition);
+        }
+        
+        .nav-link,
+        .navbar-brand {
+          color: var(--text-dark) !important;
+          font-weight: 600;
+          transition: color 0.3s ease;
+        }
+        
+        .nav-link:hover {
+          color: var(--pastel-dark-pink) !important;
+        }
+        
+        /* Ensure Signup button on navbar is visible */
+        .navbar .btn-premium {
+          color: white !important;
+          display: inline-block;
+          margin-top: 5px;
+          margin-bottom: 5px;
+        }
+        
+        /* Hero Video Styles */
+        .hero-video-container {
+          position: relative;
+          height: 80vh;
+          width: 100%;
+          overflow: hidden;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          text-align: center;
+        }
+        
+        .hero-video-wrapper {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          z-index: -2;
+          pointer-events: none;
+        }
+        
+        .hero-video-iframe {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: 100vw;
+          height: 56.25vw;
+          /* 16:9 Aspect Ratio */
+          min-height: 100vh;
+          min-width: 177.77vh;
+          /* 16:9 Aspect Ratio */
+          transform: translate(-50%, -50%);
+        }
+        
+        .hero-video {
+          /* Legacy local video support */
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          min-width: 100%;
+          min-height: 100%;
+          width: auto;
+          height: auto;
+          z-index: -2;
+          transform: translate(-50%, -50%);
+          object-fit: cover;
+        }
+        
+        .hero-overlay {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(0, 0, 0, 0.4);
+          z-index: -1;
+        }
+        
+        .hero-content {
+          z-index: 1;
+          max-width: 800px;
+        }
+        
+        .hero-content h1 {
+          font-size: clamp(3rem, 8vw, 5rem);
+          font-weight: 900;
+          margin-bottom: 1rem;
+          text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Glassmorphism Card */
+        .glass-card {
+          background: var(--glass-bg);
+          backdrop-filter: blur(15px);
+          border: 1px solid var(--glass-border);
+          border-radius: 24px;
+          box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+          padding: 3rem;
+          transition: transform 0.3s ease;
+        }
+        
+        .product-card {
+          background: var(--glass-bg);
+          border: 1px solid var(--glass-border);
+          border-radius: 24px;
+          overflow: hidden;
+          transition: var(--transition);
+          height: 100%;
+        }
+        
+        .product-card:hover {
+          transform: translateY(-12px);
+          box-shadow: 0 20px 50px rgba(126, 87, 194, 0.15);
+          border-color: var(--pastel-dark-pink);
+        }
+        
+        .product-card .card-img-top {
+          transition: transform 0.8s ease;
+        }
+        
+        .product-card:hover .card-img-top {
+          transform: scale(1.08);
+        }
+        
+        .card {
+          border: none;
+          border-radius: 20px;
+          overflow: hidden;
+          transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .card:hover {
+          transform: translateY(-10px);
+          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-img-top {
+          height: 350px;
+          object-fit: contain;
+          background-color: #fff;
+          padding: 0.5rem;
+        }
+        
+        .price-tag {
+          font-weight: 700;
+          color: var(--pastel-dark-pink);
+          font-size: 1.25rem;
+        }
+        
+        .btn-pastel {
+          background: var(--pastel-lavender) !important;
+          color: var(--text-dark) !important;
+          border: 1px solid rgba(179, 157, 219, 0.3);
+          border-radius: 50px;
+          padding: 12px 35px;
+          font-weight: 700;
+          letter-spacing: 0.5px;
+          transition: all 0.3s ease;
+          box-shadow: 0 4px 10px rgba(179, 157, 219, 0.2);
+        }
+        
+        .btn-pastel:hover {
+          transform: translateY(-2px);
+          background: var(--pastel-pink) !important;
+          box-shadow: 0 8px 20px rgba(179, 157, 219, 0.3);
+        }
+        
+        .site-footer {
+          padding: 4rem 1rem;
+          background: #f8f9fa;
+          border-top: 1px solid #eee;
+        }
+        
+        /* Back Button */
+        .back-btn {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          color: var(--text-dark);
+          text-decoration: none;
+          font-weight: 600;
+          margin-bottom: 2rem;
+          transition: color 0.3s;
+        }
+        
+        .back-btn:hover {
+          color: var(--pastel-dark-pink);
+        }
+        
+        /* E-commerce Specifics (Amazon-inspired) */
+        .product-rating {
+          color: #ffa41c;
+          font-size: 1.1rem;
+          margin-bottom: 0.5rem;
+        }
+        
+        .rating-count {
+          color: #007185;
+          font-size: 0.9rem;
+          margin-left: 5px;
+        }
+        
+        .stock-badge {
+          color: #007600;
+          font-weight: 700;
+          font-size: 1.1rem;
+          margin-bottom: 1rem;
+        }
+        
+        .feature-list {
+          list-style: none;
+          padding: 0;
+          margin: 1.5rem 0;
+        }
+        
+        .feature-list li {
+          position: relative;
+          padding-left: 25px;
+          margin-bottom: 0.8rem;
+          color: var(--text-dark);
+          font-size: 0.95rem;
+        }
+        
+        .feature-list li::before {
+          content: "✓";
+          position: absolute;
+          left: 0;
+          color: #007600;
+          font-weight: 900;
+        }
+        
+        .product-image-container {
+          background: white;
+          padding: 2rem;
+          border-radius: 8px;
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        
+        .buy-box {
+          border: 1px solid #ddd;
+          border-radius: 8px;
+          padding: 1.5rem;
+          background: #fff;
+        }
+        
+        .delivery-text {
+          font-size: 0.85rem;
+          color: var(--text-muted);
+          margin-bottom: 1rem;
+        }
+        
+        .delivery-text b {
+          color: var(--text-dark);
+        }
+        
+        /* About Us & Story Sections */
+        .story-section {
+          padding: 100px 0;
+          background: white;
+        }
+        
+        .story-image {
+          border-radius: 20px;
+          box-shadow: 20px 20px 0 var(--pastel-pink);
+          transition: var(--transition);
+        }
+        
+        .story-image:hover {
+          transform: translate(-10px, -10px);
+          box-shadow: 30px 30px 0 var(--pastel-dark-pink);
+        }
+        
+        .clean-beauty-badge {
+          text-align: center;
+          padding: 30px;
+          border-radius: 15px;
+          background: var(--pastel-pink);
+          transition: var(--transition);
+          height: 100%;
+        }
+        
+        .clean-beauty-badge i {
+          font-size: 2.5rem;
+          color: var(--pastel-dark-pink);
+          margin-bottom: 15px;
+          display: block;
+        }
+        
+        .clean-beauty-badge:hover {
+          transform: translateY(-10px);
+          background: white;
+          box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+        }
+        
+        .section-label {
+          text-transform: uppercase;
+          letter-spacing: 0.15em;
+          font-size: 0.8rem;
+          font-weight: 700;
+          color: var(--pastel-dark-pink);
+          margin-bottom: 10px;
+          display: block;
+        }
+        
+        /* Global Navigation Polishing */
+        .back-btn {
+          text-decoration: none;
+          font-weight: 600;
+          color: var(--text-muted);
+          transition: var(--transition);
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          position: relative;
+          z-index: 1050;
+          /* Super high to ensure clickability */
+        }
+        
+        .back-btn:hover {
+          color: var(--pastel-dark-pink);
+          transform: translateX(-5px);
+        }
+        
+        .trust-badge {
+          display: inline-flex;
+          align-items: center;
+          gap: 5px;
+          font-size: 0.8rem;
+          color: #555;
+          background: #f0f2f2;
+          padding: 4px 10px;
+          border-radius: 4px;
+          margin-right: 10px;
+        }
+    </style>
 </head>
 
 <body>
@@ -35,7 +548,7 @@
                     </li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     <li class="nav-item"><a class="btn btn-premium btn-signup-nav ms-lg-3 px-4"
-                            href="${pageContext.request.contextPath}/register"><i class="bi bi-person-circle me-1"></i> Register</a></li>
+                            href="${pageContext.request.contextPath}/user/register"><i class="bi bi-person-circle me-1"></i> Register</a></li>
                 </ul>
             </div>
         </div>

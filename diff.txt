@@ -1,0 +1,151 @@
+diff --git a/src/main/java/com/example/controller/UserController.java b/src/main/java/com/example/controller/UserController.java
+index 980a6bb..dd63b85 100644
+--- a/src/main/java/com/example/controller/UserController.java
++++ b/src/main/java/com/example/controller/UserController.java
+@@ -1,50 +1,104 @@
+-package com.example.controller;
+-
+-import com.example.model.User;
+-import com.example.service.UserService;
+-import org.springframework.beans.factory.annotation.Autowired;
+-import org.springframework.stereotype.Controller;
+-import org.springframework.ui.Model;
+-import org.springframework.web.bind.annotation.GetMapping;
+-import org.springframework.web.bind.annotation.ModelAttribute;
+-import org.springframework.web.bind.annotation.PostMapping;
+-
+-import org.springframework.web.servlet.mvc.support.RedirectAttributes;
++r by id.
++     */
++    @GetMapping("/api/users/{id}")
++    @ResponseBody
++    public ResponseEntity<?> getUserById(@PathVariable("id") Long id) {
++        try {
++            User user = userService.getUserById(id);
++            if (user == null) {
++                Map<String, Object> response = new HashMap<>();
++                response.put("status",  "error");
++                response.put("message", "User not found with id: " + id);
++                return ResponseEntity.status(404).body(response);
++            }
++            Map<String, Object> response = new HashMap<>();
++            response.put("status", "success");
++            response.put("user",   user);
++            return ResponseEntity.ok(response);
++        } catch (Exception e) {
++            logger.error("Database error while fetching user id {}: {}", id, e.getMessage(), e);
++            Map<String, Object> response = new HashMap<>();
++            response.put("status",  "error");
++            response.put("message", "Failed to fetch user. Database error.");
++            return ResponseEntity.status(500).body(response);
++        }
++    }
+ 
+-@Controller
+-public class UserController {
++    /**
++     * PUT /api/users/{id}
++     * Update an existing user's information.
++     */
++    @PutMapping("/api/users/{id}")
++    @ResponseBody
++    public ResponseEntity<?> updateUser(
++            @PathVariable("id") Long id,
++            @Valid @RequestBody User user,
++            BindingResult bindingResult) {
+ 
+-    @Autowired
+-    private UserService userService;
++        if (bindingResult.hasErrors()) {
++            return buildErrorResponse(bindingResult);
++        }
+ 
+-    @GetMapping("/register")
+-    public String showRegistrationForm(Model model) {
+-        model.addAttribute("user", new User());
+-        return "register";
++        try {
++            User updated = userService.updateUser(id, user);
++            if (updated == null) {
++                Map<String, Object> response = new HashMap<>();
++                response.put("status",  "error");
++                response.put("message", "User not found with id: " + id);
++                return ResponseEntity.status(404).body(response);
++            }
++            Map<String, Object> response = new HashMap<>();
++            response.put("status",  "success");
++            response.put("message", "User updated successfully");
++            response.put("user",    updated);
++            return ResponseEntity.ok(response);
++        } catch (Exception e) {
++            logger.error("Database error while updating user id {}: {}", id, e.getMessage(), e);
++            Map<String, Object> response = new HashMap<>();
++            response.put("status",  "error");
++            response.put("message", "Failed to update user. Database error.");
++            return ResponseEntity.status(500).body(response);
++        }
+     }
+-
+-    @PostMapping("/register")
+-    public String registerUser(@ModelAttribute("user") User user, RedirectAttributes redirectAttributes) {
+-        userService.registerUser(user);
+-        redirectAttributes.addFlashAttribute("successMessage", "Registered successfully! Please log in.");
+-        return "redirect:/login";
++    /**
++     * DELETE /api/users/{id}
++     * Delete a user by id.
++     */
++    @DeleteMapping("/api/users/{id}")
++    @ResponseBody
++    public ResponseEntity<?> deleteUser(@PathVariable("id") Long id) {
++        try {
++            boolean deleted = userService.deleteUser(id);
++            if (!deleted) {
++                Map<String, Object> response = new HashMap<>();
++                response.put("status",  "error");
++                response.put("message", "User not found with id: " + id);
++                return ResponseEntity.status(404).body(response);
++            }
++            Map<String, Object> response = new HashMap<>();
++            response.put("status",  "success");
++            response.put("message", "User deleted successfully");
++            return ResponseEntity.ok(response);
++        } catch (Exception e) {
++            logger.error("Database error while deleting user id {}: {}", id, e.getMessage(), e);
++            Map<String, Object> response = new HashMap<>();
++            response.put("status",  "error");
++            response.put("message", "Failed to delete user. Database error.");
++            return ResponseEntity.status(500).body(response);
++        }
+     }
+ 
+-    @GetMapping("/login")
+-    public String showLoginForm() {
+-        return "login";
+-    }
++    // ==================== HELPER ====================
+ 
+-    @PostMapping("/login")
+-    public String loginUser(@ModelAttribute("user") User user, Model model) {
+-        User authenticatedUser = userService.authenticate(user.getEmail(), user.getPassword());
+-        if (authenticatedUser != null) {
+-            model.addAttribute("registeredUser", authenticatedUser);
+-            model.addAttribute("loginSuccess", "Login successfully!");
+-            return "userSummary";
+-        } else {
+-            model.addAttribute("error", "Invalid email or password");
+-            return "login";
++    /** Collects Bean Validation errors and returns a structured 400 response. */
++    private ResponseEntity<?> buildErrorResponse(BindingResult bindingResult) {
++        Map<String, String> errors = new HashMap<>();
++        for (FieldError error : bindingResult.getFieldErrors()) {
++            errors.put(error.getField(), error.getDefaultMessage());
+         }
++        Map<String, Object> response = new HashMap<>();
++        response.put("status", "error");
++        response.put("errors", errors);
++        return ResponseEntity.badRequest().body(response);
+     }
+-}
++}
+\ No newline at end of file

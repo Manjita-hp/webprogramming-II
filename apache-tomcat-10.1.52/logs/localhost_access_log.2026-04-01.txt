@@ -1,0 +1,4 @@
+0:0:0:0:0:0:0:1 - - [01/Apr/2026:07:14:46 +0545] "GET /SpringMvcHelloWorld/api/employees HTTP/1.1" 200 56
+0:0:0:0:0:0:0:1 - - [01/Apr/2026:07:14:56 +0545] "POST /SpringMvcHelloWorld/api/employees HTTP/1.1" 200 198
+0:0:0:0:0:0:0:1 - - [01/Apr/2026:07:40:20 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 836
+0:0:0:0:0:0:0:1 - - [01/Apr/2026:07:40:20 +0545] "GET /SpringMvcHelloWorld/style.css HTTP/1.1" 404 760

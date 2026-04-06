@@ -18,7 +18,6 @@ src/main/
         ├── dispatcher-servlet.xml  <-- Spring MVC config
         └── web.xml                 <-- Deployment descriptor
 ```
-
 ## How to Run
 
 1. Build: `mvn clean package`
