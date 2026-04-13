@@ -169,18 +169,33 @@
                     },
                     body: JSON.stringify(user)
                 })
-                .then(response => response.json())
+                .then(async response => {
+                    // Try to parse the response as JSON (handles both success and API-defined errors)
+                    let text = await response.text();
+                    let data;
+                    try {
+                        data = JSON.parse(text);
+                    } catch (e) {
+                        // If it's not JSON (like a 404 HTML error page), throw a clear error message
+                        throw new Error("Server returned HTTP " + response.status + ". See console for HTML text.");
+                    }
+                    
+                    if (!response.ok) {
+                        throw new Error(data.message || "Sign up failed");
+                    }
+                    return data;
+                })
                 .then(data => {
                     // Show postman like json summary
                     alert("JSON Data Received (Postman simulation):\n" + JSON.stringify(data, null, 2));
                     if (data.status === "success") {
-                        // Redirect to employee registration form
-                        window.location.href = "${pageContext.request.contextPath}/register"; 
+                        // Redirect to login page
+                        window.location.href = "${pageContext.request.contextPath}/login"; 
                     }
                 })
                 .catch(error => {
-                    console.error("Error:", error);
-                    alert("Failed to register. See console for details.");
+                    console.error("Error Details:", error);
+                    alert("Failed to register. Reason: " + error.message);
                 });
             });
         });

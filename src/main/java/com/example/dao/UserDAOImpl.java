@@ -1,9 +1,6 @@
 package com.example.dao;
 
-import java.sql.PreparedStatement;
-import java.sql.Statement;
-import java.util.List;
-
+import com.example.dto.UserDTO;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.jdbc.core.JdbcTemplate;
@@ -12,11 +9,10 @@ import org.springframework.jdbc.support.GeneratedKeyHolder;
 import org.springframework.jdbc.support.KeyHolder;
 import org.springframework.stereotype.Repository;
 
-import com.example.dto.UserDTO;
+import java.sql.PreparedStatement;
+import java.sql.Statement;
+import java.util.List;
 
-/**
- * UserDAOImpl — handles all SQL operations for the "users" table using H2.
- */
 @Repository
 public class UserDAOImpl implements UserDAO {
 
@@ -26,11 +22,11 @@ public class UserDAOImpl implements UserDAO {
 
     private final RowMapper<UserDTO> rowMapper = (rs, rowNum) -> new UserDTO(
             rs.getLong("id"),
-            rs.getString("name"),
+            rs.getString("username"),
+            rs.getString("password"),
             rs.getString("email"),
             rs.getString("address"),
-            rs.getString("contact"),
-            rs.getString("password")
+            rs.getString("contact")
     );
 
     public UserDAOImpl(JdbcTemplate jdbcTemplate) {
@@ -40,43 +36,58 @@ public class UserDAOImpl implements UserDAO {
 
     private void initTable() {
         try {
-            jdbcTemplate.execute("DROP TABLE IF EXISTS users");
             jdbcTemplate.execute(
-                "CREATE TABLE users (" +
-                "id         BIGINT AUTO_INCREMENT PRIMARY KEY, " +
-                "name       VARCHAR(255) NOT NULL, " +
-                "email      VARCHAR(255) NOT NULL UNIQUE, " +
-                "address    VARCHAR(255) NOT NULL, " +
-                "contact    VARCHAR(50), " +
-                "password   VARCHAR(255) NOT NULL" +
-                ")"
+                    "CREATE TABLE IF NOT EXISTS app_users (" +
+                            "id BIGINT AUTO_INCREMENT PRIMARY KEY, " +
+                            "username VARCHAR(255) NOT NULL UNIQUE, " +
+                            "password VARCHAR(255) NOT NULL, " +
+                            "email VARCHAR(255) NOT NULL, " +
+                            "address VARCHAR(255), " +
+                            "contact VARCHAR(255)" +
+                            ")"
             );
-            logger.info("User table initialized successfully");
+            
+            try {
+                jdbcTemplate.execute("ALTER TABLE app_users ADD COLUMN address VARCHAR(255)");
+            } catch (Exception e) {
+                logger.warn("Could not add address column: " + e.getMessage());
+            }
+            
+            try {
+                jdbcTemplate.execute("ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)");
+            } catch (Exception e) {
+                logger.warn("Could not add contact column: " + e.getMessage());
+            }
+            
+            logger.info("app_users table initialized successfully");
         } catch (Exception e) {
-            logger.error("Failed to initialize user table: {}", e.getMessage(), e);
+            logger.error("Failed to initialize app_users table: {}", e.getMessage(), e);
             throw e;
         }
     }
 
     @Override
     public UserDTO save(UserDTO user) {
-        String sql = "INSERT INTO users (name, email, address, contact, password) VALUES (?, ?, ?, ?, ?)";
+        String sql = "INSERT INTO app_users (username, password, email, address, contact) VALUES (?, ?, ?, ?, ?)";
         try {
             KeyHolder keyHolder = new GeneratedKeyHolder();
+
             jdbcTemplate.update(connection -> {
                 PreparedStatement ps = connection.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS);
-                ps.setString(1, user.getName());
-                ps.setString(2, user.getEmail());
-                ps.setString(3, user.getAddress());
-                ps.setString(4, user.getContact());
-                ps.setString(5, user.getPassword());
+                ps.setString(1, user.getUsername());
+                ps.setString(2, user.getPassword());
+                ps.setString(3, user.getEmail());
+                ps.setString(4, user.getAddress());
+                ps.setString(5, user.getContact());
                 return ps;
             }, keyHolder);
 
             Long generatedId = keyHolder.getKey().longValue();
             user.setId(generatedId);
-            logger.info("User inserted successfully with id: {}", generatedId);
+
+            logger.info("User registered successfully with id: {}", generatedId);
             return user;
+
         } catch (Exception e) {
             logger.error("Database error while saving user: {}", e.getMessage(), e);
             throw e;
@@ -84,65 +95,16 @@ public class UserDAOImpl implements UserDAO {
     }
 
     @Override
-    public List<UserDTO> findAll() {
+    public UserDTO findByUsername(String username) {
         try {
-            return jdbcTemplate.query("SELECT * FROM users", rowMapper);
-        } catch (Exception e) {
-            logger.error("Database error while fetching all users: {}", e.getMessage(), e);
-            throw e;
-        }
-    }
-
-    @Override
-    public UserDTO findById(Long id) {
-        try {
-            List<UserDTO> results = jdbcTemplate.query("SELECT * FROM users WHERE id = ?", rowMapper, id);
-            return results.isEmpty() ? null : results.get(0);
-        } catch (Exception e) {
-            logger.error("Database error while fetching user with id {}: {}", id, e.getMessage(), e);
-            throw e;
-        }
-    }
-
-    @Override
-    public UserDTO findByEmail(String email) {
-        try {
-            List<UserDTO> results = jdbcTemplate.query("SELECT * FROM users WHERE email = ?", rowMapper, email);
-            return results.isEmpty() ? null : results.get(0);
-        } catch (Exception e) {
-            logger.error("Database error while fetching user with email {}: {}", email, e.getMessage(), e);
-            throw e;
-        }
-    }
-
-    @Override
-    public UserDTO update(Long id, UserDTO user) {
-        try {
-            int rows = jdbcTemplate.update(
-                "UPDATE users SET name = ?, email = ?, address = ?, contact = ?, password = ? WHERE id = ?",
-                user.getName(), user.getEmail(), user.getAddress(), user.getContact(), user.getPassword(), id
+            List<UserDTO> results = jdbcTemplate.query(
+                    "SELECT * FROM app_users WHERE username = ? OR email = ?", rowMapper, username, username
             );
-            if (rows == 0) return null;
-            user.setId(id);
-            logger.info("User updated successfully with id: {}", id);
-            return user;
-        } catch (Exception e) {
-            logger.error("Database error while updating user with id {}: {}", id, e.getMessage(), e);
-            throw e;
-        }
-    }
 
-    @Override
-    public boolean delete(Long id) {
-        try {
-            int rows = jdbcTemplate.update("DELETE FROM users WHERE id = ?", id);
-            if (rows > 0) {
-                logger.info("User deleted successfully with id: {}", id);
-                return true;
-            }
-            return false;
+            return results.isEmpty() ? null : results.get(0);
+
         } catch (Exception e) {
-            logger.error("Database error while deleting user with id {}: {}", id, e.getMessage(), e);
+            logger.error("Database error while finding user '{}': {}", username, e.getMessage(), e);
             throw e;
         }
     }

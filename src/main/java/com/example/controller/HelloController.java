@@ -48,6 +48,12 @@ public class HelloController {
         return "redirect:/hello";
     }
 
+    @GetMapping({"/home", "/index.jsp"})
+    public String index(){
+        // Return the view name - ViewResolver will resolve this to /WEB-INF/views/index.jsp
+        return "index";
+    }
+
     /**
      * Handles GET requests to "/hello".
      *
@@ -67,10 +73,4 @@ public class HelloController {
         return "hello";
             }
 
-    @GetMapping("/home")
-    public String index(){
-        // Return the view name - ViewResolver will resolve this to /WEB-INF/views/hello.jsp
-        return "index";
-
-    }
 }

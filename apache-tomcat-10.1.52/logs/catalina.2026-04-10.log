@@ -1,0 +1,155 @@
+10-Apr-2026 07:38:08.335 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+10-Apr-2026 07:38:08.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+10-Apr-2026 07:38:08.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+10-Apr-2026 07:38:08.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+10-Apr-2026 07:38:08.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+10-Apr-2026 07:38:08.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+10-Apr-2026 07:38:08.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+10-Apr-2026 07:38:08.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.2+12-54
+10-Apr-2026 07:38:08.343 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+10-Apr-2026 07:38:08.343 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 07:38:08.344 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 07:38:08.367 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+10-Apr-2026 07:38:08.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+10-Apr-2026 07:38:08.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+10-Apr-2026 07:38:08.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+10-Apr-2026 07:38:08.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+10-Apr-2026 07:38:08.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+10-Apr-2026 07:38:08.372 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+10-Apr-2026 07:38:08.372 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+10-Apr-2026 07:38:08.373 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+10-Apr-2026 07:38:08.374 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+10-Apr-2026 07:38:08.375 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+10-Apr-2026 07:38:08.375 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 07:38:08.375 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 07:38:08.377 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+10-Apr-2026 07:38:08.388 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\PuTTY\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Apache\maven\bin;C:\Users\ACER\Downloads\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\Apache\maven\bin;C:\Users\ACER\AppData\Local\Microsoft\WindowsApps;C:\Users\ACER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ACER\AppData\Roaming\npm;C:\Program Files\nodejs\;C:\Users\ACER\AppData\Local\Programs\Antigravity\bin;.]
+10-Apr-2026 07:38:08.926 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+10-Apr-2026 07:38:08.971 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [971] milliseconds
+10-Apr-2026 07:38:09.085 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+10-Apr-2026 07:38:09.086 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+10-Apr-2026 07:38:09.128 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+10-Apr-2026 07:38:09.157 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld] was found with a last modified time that did not match the associated WAR. It will be deleted.
+10-Apr-2026 07:38:14.662 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+10-Apr-2026 07:38:23.190 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [14,058] ms
+10-Apr-2026 07:38:23.192 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+10-Apr-2026 07:38:23.304 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [113] ms
+10-Apr-2026 07:38:23.306 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+10-Apr-2026 07:38:24.865 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,560] ms
+10-Apr-2026 07:38:24.867 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+10-Apr-2026 07:38:25.090 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [224] ms
+10-Apr-2026 07:38:25.092 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+10-Apr-2026 07:38:25.190 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [98] ms
+10-Apr-2026 07:38:25.191 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+10-Apr-2026 07:38:25.375 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [184] ms
+10-Apr-2026 07:38:25.383 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+10-Apr-2026 07:38:25.425 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [16440] milliseconds
+10-Apr-2026 08:37:34.916 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+10-Apr-2026 08:37:34.920 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+10-Apr-2026 08:37:34.922 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+10-Apr-2026 08:37:34.922 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+10-Apr-2026 08:37:34.922 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+10-Apr-2026 08:37:34.922 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+10-Apr-2026 08:37:34.922 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+10-Apr-2026 08:37:34.922 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.2+12-54
+10-Apr-2026 08:37:34.923 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+10-Apr-2026 08:37:34.923 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:37:34.923 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:37:34.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+10-Apr-2026 08:37:34.932 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+10-Apr-2026 08:37:34.933 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+10-Apr-2026 08:37:34.934 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+10-Apr-2026 08:37:34.934 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:37:34.934 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:37:34.934 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+10-Apr-2026 08:37:34.938 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\PuTTY\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Apache\maven\bin;C:\Users\ACER\Downloads\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\Apache\maven\bin;C:\Users\ACER\AppData\Local\Microsoft\WindowsApps;C:\Users\ACER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ACER\AppData\Roaming\npm;C:\Program Files\nodejs\;C:\Users\ACER\AppData\Local\Programs\Antigravity\bin;.]
+10-Apr-2026 08:37:35.129 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+10-Apr-2026 08:37:35.146 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [376] milliseconds
+10-Apr-2026 08:37:35.183 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+10-Apr-2026 08:37:35.183 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+10-Apr-2026 08:37:35.202 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+10-Apr-2026 08:37:35.216 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld] was found with a last modified time that did not match the associated WAR. It will be deleted.
+10-Apr-2026 08:37:37.525 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+10-Apr-2026 08:37:40.958 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [5,755] ms
+10-Apr-2026 08:37:40.961 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+10-Apr-2026 08:37:40.993 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [32] ms
+10-Apr-2026 08:37:40.995 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+10-Apr-2026 08:37:41.400 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [405] ms
+10-Apr-2026 08:37:41.403 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+10-Apr-2026 08:37:41.438 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [36] ms
+10-Apr-2026 08:37:41.438 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+10-Apr-2026 08:37:41.467 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [29] ms
+10-Apr-2026 08:37:41.469 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+10-Apr-2026 08:37:41.489 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [20] ms
+10-Apr-2026 08:37:41.493 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+10-Apr-2026 08:37:41.508 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [6360] milliseconds
+10-Apr-2026 08:46:20.477 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Could not contact [localhost:8005] (base port [8005] and offset [0]). Tomcat may not be running.
+10-Apr-2026 08:46:20.480 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Error stopping Catalina
+	java.net.ConnectException: Connection refused: connect
+		at java.base/sun.nio.ch.Net.connect0(Native Method)
+		at java.base/sun.nio.ch.Net.connect(Net.java:535)
+		at java.base/sun.nio.ch.Net.connect(Net.java:524)
+		at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+		at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:282)
+		at java.base/java.net.Socket.connect(Socket.java:665)
+		at java.base/java.net.Socket.connect(Socket.java:603)
+		at java.base/java.net.Socket.<init>(Socket.java:470)
+		at java.base/java.net.Socket.<init>(Socket.java:276)
+		at org.apache.catalina.startup.Catalina.stopServer(Catalina.java:654)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+		at org.apache.catalina.startup.Bootstrap.stopServer(Bootstrap.java:390)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:479)
+10-Apr-2026 08:46:52.186 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+10-Apr-2026 08:46:52.188 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+10-Apr-2026 08:46:52.189 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+10-Apr-2026 08:46:52.189 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+10-Apr-2026 08:46:52.189 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+10-Apr-2026 08:46:52.189 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+10-Apr-2026 08:46:52.189 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+10-Apr-2026 08:46:52.190 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.2+12-54
+10-Apr-2026 08:46:52.190 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+10-Apr-2026 08:46:52.190 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:46:52.190 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:46:52.197 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\conf\logging.properties
+10-Apr-2026 08:46:52.197 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+10-Apr-2026 08:46:52.197 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+10-Apr-2026 08:46:52.197 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52
+10-Apr-2026 08:46:52.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\temp
+10-Apr-2026 08:46:52.204 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\PuTTY\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Apache\maven\bin;C:\Users\ACER\Downloads\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\Apache\maven\bin;C:\Users\ACER\AppData\Local\Microsoft\WindowsApps;C:\Users\ACER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ACER\AppData\Roaming\npm;C:\Program Files\nodejs\;C:\Users\ACER\AppData\Local\Programs\Antigravity\bin;.]
+10-Apr-2026 08:46:52.383 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+10-Apr-2026 08:46:52.399 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [346] milliseconds
+10-Apr-2026 08:46:52.433 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+10-Apr-2026 08:46:52.433 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+10-Apr-2026 08:46:52.455 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+10-Apr-2026 08:46:52.469 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld] was found with a last modified time that did not match the associated WAR. It will be deleted.
+10-Apr-2026 08:46:54.925 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+10-Apr-2026 08:46:58.258 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [5,802] ms
+10-Apr-2026 08:46:58.259 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs]
+10-Apr-2026 08:46:58.292 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\docs] has finished in [34] ms
+10-Apr-2026 08:46:58.292 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples]
+10-Apr-2026 08:46:58.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\examples] has finished in [393] ms
+10-Apr-2026 08:46:58.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager]
+10-Apr-2026 08:46:58.721 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [36] ms
+10-Apr-2026 08:46:58.723 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager]
+10-Apr-2026 08:46:58.755 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\manager] has finished in [32] ms
+10-Apr-2026 08:46:58.755 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT]
+10-Apr-2026 08:46:58.777 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\ACER\OneDrive\Documents\SpringMvcHelloWorld 1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [22] ms
+10-Apr-2026 08:46:58.781 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+10-Apr-2026 08:46:58.796 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [6396] milliseconds
