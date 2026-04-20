@@ -976,3 +976,8 @@ SELECT * FROM users WHERE username = ? [42122-224]
 13-Apr-2026 12:15:32.630 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
 13-Apr-2026 12:15:32.630 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
 13-Apr-2026 12:15:32.634 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@12e9e909')
+13-Apr-2026 22:46:00.490 INFO [main] org.apache.catalina.core.ApplicationContext.log No Spring WebApplicationInitializer types detected on classpath
+13-Apr-2026 22:46:00.768 INFO [main] org.apache.catalina.core.ApplicationContext.log Initializing Spring DispatcherServlet 'dispatcher'
+13-Apr-2026 22:46:07.103 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+13-Apr-2026 22:46:07.103 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+13-Apr-2026 22:46:07.106 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@22955ef2')

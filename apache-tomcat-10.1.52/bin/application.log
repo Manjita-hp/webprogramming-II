@@ -1920,3 +1920,487 @@ SELECT * FROM users WHERE username = ? [42122-224]
 2026-04-13 12:16:30 [http-nio-8080-exec-10] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 8
 2026-04-13 12:16:30 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 8
 2026-04-13 12:16:30 [http-nio-8080-exec-10] INFO  c.e.controller.EmployeeController - Employee registered via form POST: id=8, name=Manjita Mishra
+2026-04-13 22:46:00 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-13 22:46:03 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-13 22:46:03 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-13 22:46:03 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-13 22:46:04 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-13 22:46:05 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-13 22:46:06 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5423 ms
+2026-04-13 22:47:11 [http-nio-8080-exec-3] WARN  o.s.web.servlet.PageNotFound - No mapping for GET /SpringMvcHelloWorld/image6.png
+2026-04-13 22:47:11 [http-nio-8080-exec-5] WARN  o.s.web.servlet.PageNotFound - No mapping for GET /SpringMvcHelloWorld/style.css
+2026-04-13 22:47:11 [http-nio-8080-exec-4] WARN  o.s.web.servlet.PageNotFound - No mapping for GET /SpringMvcHelloWorld/page7.png
+2026-04-13 22:47:11 [http-nio-8080-exec-5] WARN  o.s.web.servlet.PageNotFound - No endpoint GET /SpringMvcHelloWorld/style.css.
+2026-04-13 22:47:11 [http-nio-8080-exec-3] WARN  o.s.web.servlet.PageNotFound - No endpoint GET /SpringMvcHelloWorld/image6.png.
+2026-04-13 22:47:11 [http-nio-8080-exec-4] WARN  o.s.web.servlet.PageNotFound - No endpoint GET /SpringMvcHelloWorld/page7.png.
+2026-04-13 22:47:11 [http-nio-8080-exec-7] WARN  o.s.web.servlet.PageNotFound - No mapping for GET /SpringMvcHelloWorld/founderimage.png
+2026-04-13 22:47:11 [http-nio-8080-exec-6] WARN  o.s.web.servlet.PageNotFound - No mapping for GET /SpringMvcHelloWorld/image1.png
+2026-04-13 22:47:11 [http-nio-8080-exec-6] WARN  o.s.web.servlet.PageNotFound - No endpoint GET /SpringMvcHelloWorld/image1.png.
+2026-04-13 22:47:11 [http-nio-8080-exec-7] WARN  o.s.web.servlet.PageNotFound - No endpoint GET /SpringMvcHelloWorld/founderimage.png.
+2026-04-13 22:48:06 [http-nio-8080-exec-4] ERROR com.example.dao.UserDAOImpl - Database error while saving user: PreparedStatementCallback; Unique index or primary key violation: "PUBLIC.CONSTRAINT_INDEX_4A ON PUBLIC.APP_USERS(USERNAME NULLS FIRST) VALUES ( /* 4 */ 'Sasmit Pokharel' )"; SQL statement:
+INSERT INTO app_users (username, password, email, address, contact) VALUES (?, ?, ?, ?, ?) [23505-224]
+org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; Unique index or primary key violation: "PUBLIC.CONSTRAINT_INDEX_4A ON PUBLIC.APP_USERS(USERNAME NULLS FIRST) VALUES ( /* 4 */ 'Sasmit Pokharel' )"; SQL statement:
+INSERT INTO app_users (username, password, email, address, contact) VALUES (?, ?, ?, ?, ?) [23505-224]
+	at org.springframework.jdbc.support.SQLExceptionSubclassTranslator.doTranslate(SQLExceptionSubclassTranslator.java:95)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1556)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:677)
+	at org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:1003)
+	at com.example.dao.UserDAOImpl.save(UserDAOImpl.java:75)
+	at com.example.service.UserService.registerUser(UserService.java:45)
+	at com.example.controller.UserController.registerUserApi(UserController.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1775)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Unique index or primary key violation: "PUBLIC.CONSTRAINT_INDEX_4A ON PUBLIC.APP_USERS(USERNAME NULLS FIRST) VALUES ( /* 4 */ 'Sasmit Pokharel' )"; SQL statement:
+INSERT INTO app_users (username, password, email, address, contact) VALUES (?, ?, ?, ?, ?) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.index.Index.getDuplicateKeyException(Index.java:527)
+	at org.h2.mvstore.db.MVSecondaryIndex.checkUnique(MVSecondaryIndex.java:223)
+	at org.h2.mvstore.db.MVSecondaryIndex.add(MVSecondaryIndex.java:184)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:163)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$update$3(JdbcTemplate.java:1004)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:658)
+	... 41 common frames omitted
+2026-04-13 22:48:06 [http-nio-8080-exec-4] ERROR c.example.controller.UserController - Error in registerUserApi
+org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; Unique index or primary key violation: "PUBLIC.CONSTRAINT_INDEX_4A ON PUBLIC.APP_USERS(USERNAME NULLS FIRST) VALUES ( /* 4 */ 'Sasmit Pokharel' )"; SQL statement:
+INSERT INTO app_users (username, password, email, address, contact) VALUES (?, ?, ?, ?, ?) [23505-224]
+	at org.springframework.jdbc.support.SQLExceptionSubclassTranslator.doTranslate(SQLExceptionSubclassTranslator.java:95)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:107)
+	at org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1556)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:677)
+	at org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:1003)
+	at com.example.dao.UserDAOImpl.save(UserDAOImpl.java:75)
+	at com.example.service.UserService.registerUser(UserService.java:45)
+	at com.example.controller.UserController.registerUserApi(UserController.java:96)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:654)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1775)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Unique index or primary key violation: "PUBLIC.CONSTRAINT_INDEX_4A ON PUBLIC.APP_USERS(USERNAME NULLS FIRST) VALUES ( /* 4 */ 'Sasmit Pokharel' )"; SQL statement:
+INSERT INTO app_users (username, password, email, address, contact) VALUES (?, ?, ?, ?, ?) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.index.Index.getDuplicateKeyException(Index.java:527)
+	at org.h2.mvstore.db.MVSecondaryIndex.checkUnique(MVSecondaryIndex.java:223)
+	at org.h2.mvstore.db.MVSecondaryIndex.add(MVSecondaryIndex.java:184)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:163)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at org.springframework.jdbc.core.JdbcTemplate.lambda$update$3(JdbcTemplate.java:1004)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:658)
+	... 41 common frames omitted
+2026-04-13 22:48:06 [http-nio-8080-exec-2] INFO  com.example.dao.UserDAOImpl - User registered successfully with id: 4
+2026-04-13 22:48:06 [http-nio-8080-exec-2] INFO  com.example.service.UserService - User 'Sasmit Pokharel' registered successfully
+2026-04-13 22:48:56 [http-nio-8080-exec-8] INFO  com.example.service.UserService - Login successful for user 'Sasmit Pokharel'
+2026-04-13 22:50:05 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Registering new employee: name=Sudan Gurung, email=ktogurungmah3@gmail.com, position=Data Analyst
+2026-04-13 22:50:05 [http-nio-8080-exec-4] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 9
+2026-04-13 22:50:05 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 9
+2026-04-13 22:50:05 [http-nio-8080-exec-4] INFO  c.e.controller.EmployeeController - Employee registered via form POST: id=9, name=Sudan Gurung
+2026-04-17 08:02:06 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 08:02:09 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-17 08:02:10 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-17 08:02:10 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-17 08:02:10 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-17 08:02:11 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 08:02:12 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5334 ms
+2026-04-17 08:02:56 [http-nio-8080-exec-1] INFO  com.example.dao.UserDAOImpl - User registered successfully with id: 12
+2026-04-17 08:02:56 [http-nio-8080-exec-1] INFO  com.example.service.UserService - User 'gatlinguser' registered successfully
+2026-04-17 08:02:57 [http-nio-8080-exec-5] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:02:57 [http-nio-8080-exec-4] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:02:58 [http-nio-8080-exec-3] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:02:58 [http-nio-8080-exec-4] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:02:59 [http-nio-8080-exec-5] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:02:59 [http-nio-8080-exec-7] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:02:59 [http-nio-8080-exec-5] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:02:59 [http-nio-8080-exec-9] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:02:59 [http-nio-8080-exec-9] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:02:59 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Registering new employee: name=Bob Johnson, email=bob@example.com, position=Designer
+2026-04-17 08:02:59 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Registering new employee: name=Jane Smith, email=jane@example.com, position=Manager
+2026-04-17 08:02:59 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Registering new employee: name=Abiral Khanal, email=abiral@example.com, position=Developer
+2026-04-17 08:02:59 [http-nio-8080-exec-6] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 10
+2026-04-17 08:02:59 [http-nio-8080-exec-1] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 11
+2026-04-17 08:02:59 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 11
+2026-04-17 08:02:59 [http-nio-8080-exec-8] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:02:59 [http-nio-8080-exec-1] INFO  c.e.controller.EmployeeController - Employee created via API: id=11, name=Bob Johnson
+2026-04-17 08:02:59 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 10
+2026-04-17 08:02:59 [http-nio-8080-exec-6] INFO  c.e.controller.EmployeeController - Employee created via API: id=10, name=Abiral Khanal
+2026-04-17 08:02:59 [http-nio-8080-exec-8] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:02:59 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Registering new employee: name=Alice Williams, email=alice@example.com, position=Tester
+2026-04-17 08:02:59 [http-nio-8080-exec-10] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 12
+2026-04-17 08:02:59 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 12
+2026-04-17 08:02:59 [http-nio-8080-exec-10] INFO  c.e.controller.EmployeeController - Employee created via API: id=12, name=Jane Smith
+2026-04-17 08:02:59 [http-nio-8080-exec-2] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 13
+2026-04-17 08:02:59 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 13
+2026-04-17 08:02:59 [http-nio-8080-exec-2] INFO  c.e.controller.EmployeeController - Employee created via API: id=13, name=Alice Williams
+2026-04-17 08:03:00 [http-nio-8080-exec-9] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:03:00 [http-nio-8080-exec-8] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:03:00 [http-nio-8080-exec-8] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:03:00 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Registering new employee: name=Charlie Brown, email=charlie@example.com, position=DevOps
+2026-04-17 08:03:00 [http-nio-8080-exec-6] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 14
+2026-04-17 08:03:00 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 14
+2026-04-17 08:03:00 [http-nio-8080-exec-6] INFO  c.e.controller.EmployeeController - Employee created via API: id=14, name=Charlie Brown
+2026-04-17 08:03:01 [http-nio-8080-exec-3] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:03:01 [http-nio-8080-exec-3] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:03:01 [http-nio-8080-exec-3] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:03:01 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Registering new employee: name=Diana Prince, email=diana@example.com, position=Analyst
+2026-04-17 08:03:01 [http-nio-8080-exec-4] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 15
+2026-04-17 08:03:01 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 15
+2026-04-17 08:03:01 [http-nio-8080-exec-4] INFO  c.e.controller.EmployeeController - Employee created via API: id=15, name=Diana Prince
+2026-04-17 08:03:02 [http-nio-8080-exec-7] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:03:02 [http-nio-8080-exec-2] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:03:02 [http-nio-8080-exec-2] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:03:02 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Registering new employee: name=Evan Davis, email=evan@example.com, position=Architect
+2026-04-17 08:03:02 [http-nio-8080-exec-5] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 16
+2026-04-17 08:03:02 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 16
+2026-04-17 08:03:02 [http-nio-8080-exec-5] INFO  c.e.controller.EmployeeController - Employee created via API: id=16, name=Evan Davis
+2026-04-17 08:03:03 [http-nio-8080-exec-8] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:03:03 [http-nio-8080-exec-6] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:03:03 [http-nio-8080-exec-6] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:03:03 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Registering new employee: name=Fiona Green, email=fiona@example.com, position=Intern
+2026-04-17 08:03:03 [http-nio-8080-exec-1] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 17
+2026-04-17 08:03:03 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 17
+2026-04-17 08:03:03 [http-nio-8080-exec-1] INFO  c.e.controller.EmployeeController - Employee created via API: id=17, name=Fiona Green
+2026-04-17 08:03:04 [http-nio-8080-exec-4] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:03:04 [http-nio-8080-exec-10] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:03:04 [http-nio-8080-exec-10] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:03:04 [http-nio-8080-exec-7] INFO  com.example.service.EmployeeService - Registering new employee: name=George Harris, email=george@example.com, position=Lead
+2026-04-17 08:03:04 [http-nio-8080-exec-7] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 18
+2026-04-17 08:03:04 [http-nio-8080-exec-7] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 18
+2026-04-17 08:03:04 [http-nio-8080-exec-7] INFO  c.e.controller.EmployeeController - Employee created via API: id=18, name=George Harris
+2026-04-17 08:03:05 [http-nio-8080-exec-5] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:03:05 [http-nio-8080-exec-9] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:03:05 [http-nio-8080-exec-9] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:03:05 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Registering new employee: name=Hannah Lee, email=hannah@example.com, position=Support
+2026-04-17 08:03:05 [http-nio-8080-exec-8] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 19
+2026-04-17 08:03:05 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 19
+2026-04-17 08:03:05 [http-nio-8080-exec-8] INFO  c.e.controller.EmployeeController - Employee created via API: id=19, name=Hannah Lee
+2026-04-17 08:15:02 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 08:15:05 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-17 08:16:05 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 08:16:12 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-17 08:16:12 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-17 08:16:12 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-17 08:16:13 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-17 08:16:14 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 08:16:15 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 9415 ms
+2026-04-17 08:17:22 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 08:17:24 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-17 08:17:25 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-17 08:17:25 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-17 08:17:25 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-17 08:17:26 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 08:17:27 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5369 ms
+2026-04-17 08:18:04 [http-nio-8080-exec-1] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:04 [http-nio-8080-exec-3] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:04 [http-nio-8080-exec-3] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:04 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Registering new employee: name=Abiral Khanal, email=abiral@example.com, position=Developer
+2026-04-17 08:18:04 [http-nio-8080-exec-4] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 20
+2026-04-17 08:18:04 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 20
+2026-04-17 08:18:04 [http-nio-8080-exec-4] INFO  c.e.controller.EmployeeController - Employee created via API: id=20, name=Abiral Khanal
+2026-04-17 08:18:05 [http-nio-8080-exec-10] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:05 [http-nio-8080-exec-2] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:05 [http-nio-8080-exec-2] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:05 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Registering new employee: name=Jane Smith, email=jane@example.com, position=Manager
+2026-04-17 08:18:05 [http-nio-8080-exec-5] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 21
+2026-04-17 08:18:05 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 21
+2026-04-17 08:18:05 [http-nio-8080-exec-5] INFO  c.e.controller.EmployeeController - Employee created via API: id=21, name=Jane Smith
+2026-04-17 08:18:06 [http-nio-8080-exec-9] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:06 [http-nio-8080-exec-8] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:06 [http-nio-8080-exec-8] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:06 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Registering new employee: name=Bob Johnson, email=bob@example.com, position=Designer
+2026-04-17 08:18:06 [http-nio-8080-exec-6] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 22
+2026-04-17 08:18:06 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 22
+2026-04-17 08:18:06 [http-nio-8080-exec-6] INFO  c.e.controller.EmployeeController - Employee created via API: id=22, name=Bob Johnson
+2026-04-17 08:18:07 [http-nio-8080-exec-3] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:07 [http-nio-8080-exec-4] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:07 [http-nio-8080-exec-4] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:07 [http-nio-8080-exec-7] INFO  com.example.service.EmployeeService - Registering new employee: name=Alice Williams, email=alice@example.com, position=Tester
+2026-04-17 08:18:07 [http-nio-8080-exec-7] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 23
+2026-04-17 08:18:07 [http-nio-8080-exec-7] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 23
+2026-04-17 08:18:07 [http-nio-8080-exec-7] INFO  c.e.controller.EmployeeController - Employee created via API: id=23, name=Alice Williams
+2026-04-17 08:18:08 [http-nio-8080-exec-2] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:08 [http-nio-8080-exec-2] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:08 [http-nio-8080-exec-2] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:08 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Registering new employee: name=Charlie Brown, email=charlie@example.com, position=DevOps
+2026-04-17 08:18:08 [http-nio-8080-exec-5] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 24
+2026-04-17 08:18:08 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 24
+2026-04-17 08:18:08 [http-nio-8080-exec-5] INFO  c.e.controller.EmployeeController - Employee created via API: id=24, name=Charlie Brown
+2026-04-17 08:18:09 [http-nio-8080-exec-8] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:09 [http-nio-8080-exec-6] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:09 [http-nio-8080-exec-6] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:09 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Registering new employee: name=Diana Prince, email=diana@example.com, position=Analyst
+2026-04-17 08:18:09 [http-nio-8080-exec-1] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 25
+2026-04-17 08:18:09 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 25
+2026-04-17 08:18:09 [http-nio-8080-exec-1] INFO  c.e.controller.EmployeeController - Employee created via API: id=25, name=Diana Prince
+2026-04-17 08:18:10 [http-nio-8080-exec-4] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:10 [http-nio-8080-exec-7] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:10 [http-nio-8080-exec-7] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:10 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Registering new employee: name=Evan Davis, email=evan@example.com, position=Architect
+2026-04-17 08:18:10 [http-nio-8080-exec-10] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 26
+2026-04-17 08:18:10 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 26
+2026-04-17 08:18:10 [http-nio-8080-exec-10] INFO  c.e.controller.EmployeeController - Employee created via API: id=26, name=Evan Davis
+2026-04-17 08:18:11 [http-nio-8080-exec-5] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:11 [http-nio-8080-exec-9] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:11 [http-nio-8080-exec-9] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:11 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Registering new employee: name=Fiona Green, email=fiona@example.com, position=Intern
+2026-04-17 08:18:11 [http-nio-8080-exec-8] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 27
+2026-04-17 08:18:11 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 27
+2026-04-17 08:18:11 [http-nio-8080-exec-8] INFO  c.e.controller.EmployeeController - Employee created via API: id=27, name=Fiona Green
+2026-04-17 08:18:12 [http-nio-8080-exec-1] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:12 [http-nio-8080-exec-3] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:12 [http-nio-8080-exec-3] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:12 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Registering new employee: name=George Harris, email=george@example.com, position=Lead
+2026-04-17 08:18:12 [http-nio-8080-exec-4] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 28
+2026-04-17 08:18:12 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 28
+2026-04-17 08:18:12 [http-nio-8080-exec-4] INFO  c.e.controller.EmployeeController - Employee created via API: id=28, name=George Harris
+2026-04-17 08:18:13 [http-nio-8080-exec-10] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-17 08:18:13 [http-nio-8080-exec-10] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-17 08:18:13 [http-nio-8080-exec-10] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-17 08:18:13 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Registering new employee: name=Hannah Lee, email=hannah@example.com, position=Support
+2026-04-17 08:18:13 [http-nio-8080-exec-2] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 29
+2026-04-17 08:18:13 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 29
+2026-04-17 08:18:13 [http-nio-8080-exec-2] INFO  c.e.controller.EmployeeController - Employee created via API: id=29, name=Hannah Lee
+2026-04-17 08:19:27 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 08:19:30 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-17 08:19:30 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-17 08:19:30 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-17 08:19:30 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-17 08:19:31 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 08:19:33 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5788 ms
+2026-04-17 08:26:17 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-17 08:26:20 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-17 08:26:20 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-17 08:26:20 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-17 08:26:20 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-17 08:26:21 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-17 08:26:22 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5484 ms
+2026-04-20 07:52:02 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-20 07:52:04 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-20 07:52:05 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-20 07:52:05 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-20 07:52:05 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-20 07:52:06 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:52:07 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5096 ms
+2026-04-20 08:10:43 [main] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcher'
+2026-04-20 08:10:45 [main] WARN  com.example.dao.UserDAOImpl - Could not add address column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN address VARCHAR(255)]
+2026-04-20 08:10:45 [main] WARN  com.example.dao.UserDAOImpl - Could not add contact column: StatementCallback; bad SQL grammar [ALTER TABLE app_users ADD COLUMN contact VARCHAR(255)]
+2026-04-20 08:10:45 [main] INFO  com.example.dao.UserDAOImpl - app_users table initialized successfully
+2026-04-20 08:10:46 [main] INFO  com.example.dao.EmployeeDAOImpl - Employee table initialized successfully
+2026-04-20 08:10:47 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 08:10:48 [main] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5091 ms
+2026-04-20 09:15:53 [http-nio-8080-exec-1] INFO  com.example.dao.UserDAOImpl - User registered successfully with id: 13
+2026-04-20 09:15:53 [http-nio-8080-exec-1] INFO  com.example.service.UserService - User 'testuser' registered successfully
+2026-04-20 09:15:54 [http-nio-8080-exec-3] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:15:54 [http-nio-8080-exec-3] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:15:55 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Registering new employee: name=Abiral Khanal, email=abiral@example.com, position=Developer
+2026-04-20 09:15:55 [http-nio-8080-exec-2] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 30
+2026-04-20 09:15:55 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 30
+2026-04-20 09:15:55 [http-nio-8080-exec-2] INFO  c.e.controller.EmployeeController - Employee created via API: id=30, name=Abiral Khanal
+2026-04-20 09:15:56 [http-nio-8080-exec-5] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:15:56 [http-nio-8080-exec-4] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:15:56 [http-nio-8080-exec-4] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:15:56 [http-nio-8080-exec-6] ERROR c.e.controller.EmployeeController - Validation error while creating employee: [Field error in object 'employee' on field 'name': rejected value [null]; codes [NotBlank.employee.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [employee.name,name]; arguments []; default message [name]]; default message [Name is required]]
+2026-04-20 09:15:56 [http-nio-8080-exec-7] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:15:57 [http-nio-8080-exec-8] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:15:57 [http-nio-8080-exec-8] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:15:57 [http-nio-8080-exec-9] ERROR c.e.controller.EmployeeController - Validation error while creating employee: [Field error in object 'employee' on field 'email': rejected value [not-an-email]; codes [Email.employee.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [employee.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@4b107c63,.*]; default message [Email must be a valid email address]]
+2026-04-20 09:15:57 [http-nio-8080-exec-10] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:15:57 [http-nio-8080-exec-10] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:15:57 [http-nio-8080-exec-10] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:15:57 [http-nio-8080-exec-1] ERROR c.e.controller.EmployeeController - Validation error while creating employee: [Field error in object 'employee' on field 'contactNumber': rejected value [12345]; codes [Pattern.employee.contactNumber,Pattern.contactNumber,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [employee.contactNumber,contactNumber]; arguments []; default message [contactNumber],[Ljakarta.validation.constraints.Pattern$Flag;@6fef39ea,^\d{10}$]; default message [Contact number must be exactly 10 digits]]
+2026-04-20 09:15:58 [http-nio-8080-exec-3] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:15:58 [http-nio-8080-exec-2] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:15:58 [http-nio-8080-exec-2] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:15:58 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Registering new employee: name=Abiral Khanal, email=abiral@example.com, position=Developer
+2026-04-20 09:15:58 [http-nio-8080-exec-5] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 31
+2026-04-20 09:15:58 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 31
+2026-04-20 09:15:58 [http-nio-8080-exec-5] INFO  c.e.controller.EmployeeController - Employee created via API: id=31, name=Abiral Khanal
+2026-04-20 09:15:58 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Registering new employee: name=Jane Smith, email=jane@example.com, position=Manager
+2026-04-20 09:15:59 [http-nio-8080-exec-4] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 32
+2026-04-20 09:15:59 [http-nio-8080-exec-4] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 32
+2026-04-20 09:15:59 [http-nio-8080-exec-4] INFO  c.e.controller.EmployeeController - Employee created via API: id=32, name=Jane Smith
+2026-04-20 09:18:50 [http-nio-8080-exec-8] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:50 [http-nio-8080-exec-9] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:50 [http-nio-8080-exec-9] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:50 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Registering new employee: name=Abiral Khanal, email=abiral@example.com, position=Developer
+2026-04-20 09:18:50 [http-nio-8080-exec-10] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 33
+2026-04-20 09:18:50 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 33
+2026-04-20 09:18:50 [http-nio-8080-exec-10] INFO  c.e.controller.EmployeeController - Employee created via API: id=33, name=Abiral Khanal
+2026-04-20 09:18:51 [http-nio-8080-exec-1] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:51 [http-nio-8080-exec-2] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:51 [http-nio-8080-exec-2] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:51 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Registering new employee: name=Jane Smith, email=jane@example.com, position=Manager
+2026-04-20 09:18:51 [http-nio-8080-exec-5] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 34
+2026-04-20 09:18:51 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 34
+2026-04-20 09:18:51 [http-nio-8080-exec-5] INFO  c.e.controller.EmployeeController - Employee created via API: id=34, name=Jane Smith
+2026-04-20 09:18:52 [http-nio-8080-exec-6] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:52 [http-nio-8080-exec-7] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:52 [http-nio-8080-exec-7] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:52 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Registering new employee: name=Bob Johnson, email=bob@example.com, position=Designer
+2026-04-20 09:18:52 [http-nio-8080-exec-8] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 35
+2026-04-20 09:18:52 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 35
+2026-04-20 09:18:52 [http-nio-8080-exec-8] INFO  c.e.controller.EmployeeController - Employee created via API: id=35, name=Bob Johnson
+2026-04-20 09:18:53 [http-nio-8080-exec-10] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:53 [http-nio-8080-exec-3] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:53 [http-nio-8080-exec-3] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:53 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Registering new employee: name=Alice Williams, email=alice@example.com, position=Tester
+2026-04-20 09:18:53 [http-nio-8080-exec-1] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 36
+2026-04-20 09:18:53 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 36
+2026-04-20 09:18:53 [http-nio-8080-exec-1] INFO  c.e.controller.EmployeeController - Employee created via API: id=36, name=Alice Williams
+2026-04-20 09:18:54 [http-nio-8080-exec-5] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:54 [http-nio-8080-exec-4] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:54 [http-nio-8080-exec-4] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:54 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Registering new employee: name=Charlie Brown, email=charlie@example.com, position=DevOps
+2026-04-20 09:18:54 [http-nio-8080-exec-6] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 37
+2026-04-20 09:18:54 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 37
+2026-04-20 09:18:54 [http-nio-8080-exec-6] INFO  c.e.controller.EmployeeController - Employee created via API: id=37, name=Charlie Brown
+2026-04-20 09:18:55 [http-nio-8080-exec-8] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:55 [http-nio-8080-exec-9] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:55 [http-nio-8080-exec-9] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:55 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Registering new employee: name=Diana Prince, email=diana@example.com, position=Analyst
+2026-04-20 09:18:55 [http-nio-8080-exec-10] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 38
+2026-04-20 09:18:55 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 38
+2026-04-20 09:18:55 [http-nio-8080-exec-10] INFO  c.e.controller.EmployeeController - Employee created via API: id=38, name=Diana Prince
+2026-04-20 09:18:56 [http-nio-8080-exec-1] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:56 [http-nio-8080-exec-2] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:56 [http-nio-8080-exec-2] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:56 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Registering new employee: name=Evan Davis, email=evan@example.com, position=Architect
+2026-04-20 09:18:56 [http-nio-8080-exec-5] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 39
+2026-04-20 09:18:56 [http-nio-8080-exec-5] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 39
+2026-04-20 09:18:56 [http-nio-8080-exec-5] INFO  c.e.controller.EmployeeController - Employee created via API: id=39, name=Evan Davis
+2026-04-20 09:18:57 [http-nio-8080-exec-6] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:57 [http-nio-8080-exec-7] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:57 [http-nio-8080-exec-7] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:57 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Registering new employee: name=Fiona Green, email=fiona@example.com, position=Intern
+2026-04-20 09:18:57 [http-nio-8080-exec-8] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 40
+2026-04-20 09:18:57 [http-nio-8080-exec-8] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 40
+2026-04-20 09:18:57 [http-nio-8080-exec-8] INFO  c.e.controller.EmployeeController - Employee created via API: id=40, name=Fiona Green
+2026-04-20 09:18:58 [http-nio-8080-exec-10] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:58 [http-nio-8080-exec-3] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:58 [http-nio-8080-exec-3] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:58 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Registering new employee: name=George Harris, email=george@example.com, position=Lead
+2026-04-20 09:18:58 [http-nio-8080-exec-1] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 41
+2026-04-20 09:18:58 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 41
+2026-04-20 09:18:58 [http-nio-8080-exec-1] INFO  c.e.controller.EmployeeController - Employee created via API: id=41, name=George Harris
+2026-04-20 09:18:59 [http-nio-8080-exec-5] WARN  com.example.service.UserService - Registration failed — username 'gatlinguser' already exists
+2026-04-20 09:18:59 [http-nio-8080-exec-4] INFO  com.example.service.UserService - Login successful for user 'gatlinguser'
+2026-04-20 09:18:59 [http-nio-8080-exec-4] INFO  c.example.controller.AuthController - API login success for user: gatlinguser
+2026-04-20 09:18:59 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Registering new employee: name=Hannah Lee, email=hannah@example.com, position=Support
+2026-04-20 09:18:59 [http-nio-8080-exec-6] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 42
+2026-04-20 09:18:59 [http-nio-8080-exec-6] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 42
+2026-04-20 09:18:59 [http-nio-8080-exec-6] INFO  c.e.controller.EmployeeController - Employee created via API: id=42, name=Hannah Lee
+2026-04-20 09:20:17 [http-nio-8080-exec-8] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:20:17 [http-nio-8080-exec-9] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:20:17 [http-nio-8080-exec-9] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:20:17 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Registering new employee: name=Abiral Khanal, email=abiral@example.com, position=Developer
+2026-04-20 09:20:18 [http-nio-8080-exec-10] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 43
+2026-04-20 09:20:18 [http-nio-8080-exec-10] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 43
+2026-04-20 09:20:18 [http-nio-8080-exec-10] INFO  c.e.controller.EmployeeController - Employee created via API: id=43, name=Abiral Khanal
+2026-04-20 09:20:18 [http-nio-8080-exec-3] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:20:18 [http-nio-8080-exec-1] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:20:18 [http-nio-8080-exec-1] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:20:18 [http-nio-8080-exec-2] ERROR c.e.controller.EmployeeController - Validation error while creating employee: [Field error in object 'employee' on field 'name': rejected value [null]; codes [NotBlank.employee.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [employee.name,name]; arguments []; default message [name]]; default message [Name is required]]
+2026-04-20 09:20:19 [http-nio-8080-exec-5] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:20:19 [http-nio-8080-exec-4] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:20:19 [http-nio-8080-exec-4] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:20:19 [http-nio-8080-exec-6] ERROR c.e.controller.EmployeeController - Validation error while creating employee: [Field error in object 'employee' on field 'email': rejected value [not-an-email]; codes [Email.employee.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [employee.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@4b107c63,.*]; default message [Email must be a valid email address]]
+2026-04-20 09:20:20 [http-nio-8080-exec-7] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:20:20 [http-nio-8080-exec-8] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:20:20 [http-nio-8080-exec-8] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:20:20 [http-nio-8080-exec-9] ERROR c.e.controller.EmployeeController - Validation error while creating employee: [Field error in object 'employee' on field 'contactNumber': rejected value [12345]; codes [Pattern.employee.contactNumber,Pattern.contactNumber,Pattern.java.lang.String,Pattern]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [employee.contactNumber,contactNumber]; arguments []; default message [contactNumber],[Ljakarta.validation.constraints.Pattern$Flag;@6fef39ea,^\d{10}$]; default message [Contact number must be exactly 10 digits]]
+2026-04-20 09:20:20 [http-nio-8080-exec-10] WARN  com.example.service.UserService - Registration failed — username 'testuser' already exists
+2026-04-20 09:20:20 [http-nio-8080-exec-3] INFO  com.example.service.UserService - Login successful for user 'testuser'
+2026-04-20 09:20:20 [http-nio-8080-exec-3] INFO  c.example.controller.AuthController - API login success for user: testuser
+2026-04-20 09:20:20 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Registering new employee: name=Abiral Khanal, email=abiral@example.com, position=Developer
+2026-04-20 09:20:21 [http-nio-8080-exec-1] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 44
+2026-04-20 09:20:21 [http-nio-8080-exec-1] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 44
+2026-04-20 09:20:21 [http-nio-8080-exec-1] INFO  c.e.controller.EmployeeController - Employee created via API: id=44, name=Abiral Khanal
+2026-04-20 09:20:21 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Registering new employee: name=Jane Smith, email=jane@example.com, position=Manager
+2026-04-20 09:20:21 [http-nio-8080-exec-2] INFO  com.example.dao.EmployeeDAOImpl - Employee inserted successfully with id: 45
+2026-04-20 09:20:21 [http-nio-8080-exec-2] INFO  com.example.service.EmployeeService - Employee registered successfully with id: 45
+2026-04-20 09:20:21 [http-nio-8080-exec-2] INFO  c.e.controller.EmployeeController - Employee created via API: id=45, name=Jane Smith
