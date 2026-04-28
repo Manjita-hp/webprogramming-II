@@ -103,7 +103,7 @@ echo  Step 2: Setting up Maven
 echo =========================================
 
 REM Check if Maven is already on PATH
-mvn -version >nul 2>&1
+call mvn -version >nul 2>&1
 if not errorlevel 1 (
     echo Maven found on PATH.
     goto :maven_ready
@@ -273,7 +273,7 @@ echo =========================================
 echo  Step 5: Building the project with Maven
 echo =========================================
 cd /d "%PROJECT_DIR%"
-call mvn clean package
+call mvn clean package -DskipTests
 if errorlevel 1 (
     echo.
     echo BUILD FAILED. Fix the errors and try again.

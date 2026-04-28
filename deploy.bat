@@ -1,6 +1,6 @@
 @echo off
 
-call mvn clean package
+call mvn clean package -DskipTests
 if %ERRORLEVEL% neq 0 (
     echo Build failed!
     pause

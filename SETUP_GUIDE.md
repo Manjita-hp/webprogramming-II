@@ -23,7 +23,6 @@ You need two things installed before running the project:
 1. Install via Homebrew: `brew install openjdk@17`
 2. Or download from: https://adoptium.net/
 3. Verify: open Terminal and run: `java -version`
-
 ### 2. Apache Maven
 
 **Windows:**
